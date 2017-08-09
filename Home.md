@@ -1,1 +1,1 @@
-Welcome to the eAuth wiki!
+    Witamy na wiki eAuth!
