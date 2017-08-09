@@ -1,2 +1,0 @@
-    Witamy na wiki eAuth!
-
